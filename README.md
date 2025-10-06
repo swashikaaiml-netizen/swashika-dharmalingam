@@ -1,33 +1,55 @@
 # swashika-dharmalingam
-This project simulates a wireless smart campus network using Cisco Packet Tracer. It connects two buildings with secure WiFi zones and enables communication between administrative and student networks. Built as part of a state-level hackathon, where our team won 2nd prize
-Wireless WiFi Smart Campus
-🏫 Project Overview
+🌐 Wireless WiFi Smart Campus
+A Cisco Packet Tracer–Based Smart Campus Network Simulation
 
-This project simulates a smart campus network using Cisco Packet Tracer.
-It connects two buildings (Admin and Student blocks) with secure wireless networks.
+🏆 Secured 2nd Prize at a State-Level Hackathon (Final Round)
 
-🛠️ Features
+💡 Project Overview
 
-WiFi setup for both buildings
+This project showcases the idea of a Wireless Smart Campus designed using Cisco Packet Tracer.
+It connects two campus buildings through a smart wireless network, ensuring high-speed internet,
+secure connectivity, and efficient communication across all departments.
 
-Communication between devices and departments
+🎯 The goal is to create a modern, connected, and intelligent campus using network simulation.
 
-Demonstrates scalability and secure data transfer
+🧠 Key Features
 
-🏆 Achievement
+✨ Wireless connectivity between two main campus buildings
+🔒 Secure and stable Wi-Fi network configuration
+🌍 Centralized Internet access management
+📡 Smart device communication within the network
+⚙️ Real-time simulation using Cisco Packet Tracer
 
-Built during a State-Level Hackathon
+🛠️ Tools & Technologies Used
+Tool / Tech	Purpose
+🧩 Cisco Packet Tracer	Network simulation and topology design
+🖥️ Networking Fundamentals	Routers, switches, access points setup
+📊 PowerPoint (PPTX)	Project documentation & presentation
+👥 Team Collaboration	Hackathon project teamwork and execution
+🧾 Files Included
 
-Won 2nd Prize among multiple teams
+📁 hackstorm_dr.pkt → Cisco Packet Tracer file (network design)
+📁 hackstorm_dr.pptx → Presentation slides (project documentation)
 
-🧠 Tools & Technologies
+🏫 About the Developer
 
-Cisco Packet Tracer
+👩‍💻 Name: D. Swashika
+🎓 Department: Artificial Intelligence and Machine Learning (AIML)
+🏢 Institution: Theni Kammavar Sangam Polytechnic College
+💬 Aspiring Full Stack Developer | Tech Enthusiast | Innovation Driven Learner
 
-Networking Concepts (Routers, Switches, Wireless Access Points)
+🚀 Achievements
 
-IP Configuration and Subnetting
+🏅 Advanced through all 3 levels of the State-Level Hackathon
+🥈 Achieved 2nd Prize in the final round
+🌟 Recognized for creativity, teamwork, and problem-solving
 
-👩‍💻 Team
+🎓 **Academic Achievement:**  
+- Secured strong academic performance in AI & ML Diploma (up to 2nd Year)  
+- Consistently ranked among top-performing students  
 
-Developed by: D. Swashika and Team
+🔗 Connect With Me
+
+🌸 GitHub: @swashikaaAIML-netizen
+
+💌 Email: swashikaaiml@gmail.com
